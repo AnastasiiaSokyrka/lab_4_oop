@@ -17,6 +17,9 @@ int main() {
     Movie* cinemaList[5] = {movie, cartoon, action, blockbuster, series};
 
     cout << "Cinema catalog (Polymorphism Check)" << endl << endl;
+   
+    movie->play(30);
+    cout << "----------------------------------------------------" << endl;
 
     for (int i = 0; i < 5; i++) {
         cinemaList[i]->showInfo();

@@ -13,6 +13,7 @@ protected:
 public:
     Movie(string title, int duration);
     virtual void play();
+    virtual void play(int startMinute);
     virtual void showInfo();
     virtual ~Movie() {}
 };
